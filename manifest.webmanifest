@@ -1,0 +1,23 @@
+{
+  "name": "술사랑",
+  "short_name": "술사랑",
+  "description": "술 한 잔에는 여행이 있다. 소주, 막걸리, 럼, 와인이 어디서 와서 어떻게 살아남았는지 따라가는 술 역사 이야기.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#430d20",
+  "theme_color": "#430d20",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# 인증키와 개인 자료는 올리지 않는다
+*인증키*
+*.key
+.env*
+*.csv
+
+# 윈도우와 맥이 만드는 파일
+Thumbs.db
+desktop.ini
+.DS_Store
